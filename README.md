@@ -1,15 +1,12 @@
-**Smart Mobile Trash Bin Robot**
 
-Arduino-based Smart Mobile Trash Bin Robot with dual navigation modes (Line Following + Random Obstacle Avoidance) and automatic lid system.
+<h1 align="center">Smart Mobile Trash Bin Robot</h1>
 
 <p align="center">
   <img src="Images/Robot.jpeg" width="100%">
 </p>
 
-<h1 align="center">Smart Mobile Trash Bin Robot</h1>
-
 <p align="center">
-Autonomous mobile waste collection robot with dual navigation modes and automatic lid system
+Arduino-based Smart Mobile Trash Bin Robot with dual navigation modes (Line Following + Random Obstacle Avoidance) and automatic lid system.
 </p>
 
 <p align="center">
@@ -20,25 +17,6 @@ Autonomous mobile waste collection robot with dual navigation modes and automati
 <img src="https://img.shields.io/badge/License-MIT-yellow">
 </p>
 
----
-
- Table of Contents
-
-- Project Overview  
-- Features  
-- Project Demo  
-- Robot Images  
-- System Architecture  
-- Navigation Modes  
-- Sensors Used  
-- Hardware Components  
-- Circuit Diagram  
-- Working Process  
-- Project Structure  
-- Authors  
-- License  
-
----
 
 Project Overview
 
@@ -131,7 +109,7 @@ Functions
 
 ---
 
-IR Line Sensors
+## IR Line Sensors
 
 Infrared sensors detect the **black line on the floor**.
 
@@ -142,7 +120,7 @@ Functions
 
 ---
 
-Servo Motor (Lid Control)
+## Servo Motor (Lid Control)
 
 A servo motor controls the trash bin lid.
 
@@ -153,7 +131,7 @@ Functions
 
 ---
 
-Hardware Components
+## Hardware Components
 
 Main components used in this project
 
@@ -173,7 +151,7 @@ Robot chassis with wheels
 
 ---
 
-Circuit Diagram
+## Circuit Diagram
 
 <p align="center">
 <img src="Images/circuits diagram .jpeg" width="700">
@@ -181,7 +159,7 @@ Circuit Diagram
 
 ---
 
-Working Process
+## Working Process
 
 1. Robot powers on  
 2. Navigation mode is selected using the switch  
